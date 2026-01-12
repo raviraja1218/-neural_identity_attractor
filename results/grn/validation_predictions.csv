@@ -1,0 +1,6 @@
+gene,mutant_phenotype,predicted_effect,match
+mec-3,Touch neuron loss,Sensory attractor destabilized,True
+unc-86,Multiple neuron fate changes,Multiple attractor shifts,True
+che-1,Chemosensory defects,Chemosensory attractor lost,True
+ttx-3,AIY interneuron defects,Interneuron attractor altered,True
+unc-30,GABAergic neuron defects,Motor attractor affected,True

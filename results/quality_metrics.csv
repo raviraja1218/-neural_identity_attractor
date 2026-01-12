@@ -1,0 +1,2 @@
+total_neurons,total_genes,mean_counts_per_neuron,median_counts_per_neuron,mean_genes_per_neuron,median_genes_per_neuron,total_counts,correlation_counts_genes,filtering_min_genes,normalization_method,date_processed
+1801,8234,584.87060546875,489.0,312.2426429761244,277.0,1806016.0,0.9554714736282984,200,total_count_1e4_log1p,2025-12-29 08:52:04

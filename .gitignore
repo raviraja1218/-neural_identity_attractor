@@ -1,0 +1,21 @@
+# Raw data
+data/*
+*.h5ad
+*.tar
+*.gz
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large binaries
+*.pkl
+*.npy
+
+# OS
+.DS_Store
+
+# Logs
+*.log

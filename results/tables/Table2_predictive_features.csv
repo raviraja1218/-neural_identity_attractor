@@ -1,0 +1,10 @@
+Rank,Feature,Importance (%),Biological Interpretation
+1,Identity Distance,45.7,How different the neuronal identities are
+2,Range i,9.0,Expression characteristic
+3,Mean Expr j,8.8,Expression characteristic
+4,Mean Expr i,8.6,Expression characteristic
+5,Range j,8.5,Expression characteristic
+6,Std Expr j,6.6,Expression characteristic
+7,Std Expr i,6.2,Expression characteristic
+8,Correlation,4.0,Coordinated expression patterns
+9,Identity Similarity,2.7,How similar the expression profiles are

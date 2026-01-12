@@ -1,0 +1,12 @@
+regulator,target,interaction_type,source,confidence
+mec-3,mec-4,activation,PMID: 19345189,0.9
+mec-3,mec-10,activation,PMID: 19345189,0.9
+che-1,gcy-5,activation,PMID: 11299047,0.9
+che-1,gcy-6,activation,PMID: 11299047,0.9
+unc-31,flp-1,activation,WormBase,0.7
+unc-31,flp-18,activation,WormBase,0.7
+egl-44,acr-2,repression,WormBase,0.6
+egl-46,acr-2,activation,WormBase,0.6
+che-1,che-1,activation,auto-regulation,0.5
+mec-3,mec-3,activation,auto-regulation,0.5
+unc-86,unc-86,activation,auto-regulation,0.5

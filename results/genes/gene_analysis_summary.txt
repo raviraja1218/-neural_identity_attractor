@@ -1,0 +1,20 @@
+
+Gene Expression Analysis Summary:
+=================================
+Total genes analyzed: 20
+Total neuron types: 25
+
+Gene Categories:
+
+terminal_selectors: 1 genes  Mean expression: 0.536  Mean specificity: 0.825
+neuropeptides: 1 genes  Mean expression: 0.174  Mean specificity: 2.319
+receptors: 1 genes  Mean expression: 0.357  Mean specificity: 1.742
+synaptic: 1 genes  Mean expression: 0.201  Mean specificity: 4.264
+housekeeping: 1 genes  Mean expression: 0.267  Mean specificity: 2.393
+
+Top 5 Most Specific Genes:
+  gene_1083 (synaptic): specificity=4.264
+  gene_1100 (housekeeping): specificity=2.393
+  gene_2009 (neuropeptides): specificity=2.319
+  gene_1091 (receptors): specificity=1.742
+  gene_2013 (terminal_selectors): specificity=0.825

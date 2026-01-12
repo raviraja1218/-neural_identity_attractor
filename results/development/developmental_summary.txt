@@ -1,0 +1,20 @@
+
+Developmental Analysis Summary:
+===============================
+Total attractors: 25
+Root attractor: Pharyngeal_neuron_3 (Unknown)
+
+Developmental Clusters:
+
+Cluster 0 (7 types):  SAA_SAB, I5, PVT...
+Cluster 1 (16 types):  ASH_PHA_PHB, CAN, ASG...
+Cluster 2 (1 types):  AVK
+Cluster 3 (1 types):  RIS
+
+Pseudotime Statistics:
+  Mean: 2.180
+  Std: 1.331
+  Range: 0.000 to 4.920
+
+By Category:
+  Unknown: Mean pseudotime = 2.180

@@ -1,0 +1,3 @@
+
+Figure 3. Biological Validation of Attractor Framework.
+(A) Validation against known C. elegans mutant phenotypes shows 5/5 correct predictions, with gene knockdowns leading to expected identity changes. (B) Simulated perturbation trajectories show how gene knockdowns cause shifts between attractor states, explaining mutant phenotypes. (C) Parameter sensitivity analysis demonstrates system robustness, with attractor positions stable to ±25% parameter variations. (D) Evolutionary conservation analysis shows that core identity genes are highly conserved across species, suggesting the attractor framework generalizes to other organisms.

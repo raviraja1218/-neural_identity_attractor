@@ -1,0 +1,47 @@
+{
+  "phase": 2,
+  "phase_name": "Data Processing & Initial Analysis",
+  "completion_date": "2025-12-29 08:33:49",
+  "project_directory": "/home/raviraja/projects/neural_identity_attractor",
+  "raw_cells": 35987,
+  "raw_genes": 20222,
+  "neurons_identified": 24504,
+  "genes_after_filtering": 14495,
+  "cells_filtered_out": 11483,
+  "genes_filtered_out": 5727,
+  "filtering_threshold_genes": 200,
+  "filtering_threshold_cells": 10,
+  "identity_genes_selected": 150,
+  "curated_genes_found": 0,
+  "gene_categories": {
+    "highly_variable": 150
+  },
+  "mean_counts_per_cell": 1701.0267333984375,
+  "median_counts_per_cell": 1215.0,
+  "mean_genes_per_cell": 628.2633447600392,
+  "median_genes_per_cell": 514.0,
+  "output_files": {
+    "raw_data": "adata_raw.h5ad",
+    "neuron_data": "adata_neuron.h5ad",
+    "normalized_data": "adata_normalized.h5ad",
+    "gene_list": "identity_genes.txt",
+    "gene_annotations": "identity_genes_annotated.csv"
+  },
+  "next_phase": {
+    "phase_number": 3,
+    "phase_name": "GRN Dynamics & Attractor Analysis",
+    "required_inputs": [
+      "adata_normalized.h5ad",
+      "identity_genes.txt",
+      "identity_genes_annotated.csv"
+    ],
+    "key_tasks": [
+      "Build gene regulatory network (GRN) model",
+      "Find fixed points (attractors) in phase space",
+      "Calculate stability eigenvalues",
+      "Create phase portraits",
+      "Analyze basin of attraction sizes"
+    ],
+    "estimated_duration": "7 days"
+  }
+}

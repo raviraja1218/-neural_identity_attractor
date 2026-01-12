@@ -1,0 +1,34 @@
+category,file,description,size_kb,status
+GRN,results/grn/20gene_grn_complete.pkl,GRN definition (20 genes),4.0,✅
+GRN,results/grn/centroid_attractors_final.pkl,25 attractor states,4.2,✅
+GRN,results/grn/adjacency_matrix_20gene.csv,GRN interaction matrix,2.0,✅
+GRN,results/grn/validation_predictions.csv,Mutant validation predictions,0.4,✅
+GRN,results/grn/parameter_sensitivity.csv,Parameter sensitivity,0.1,✅
+GRN,results/grn/basin_data_final.npy,Basin analysis data,85.7,✅
+Statistics,results/stats/attractor_statistics.csv,Statistical properties,0,❌
+Statistics,results/stats/pairwise_distances.csv,Pairwise distances,0,❌
+Statistics,results/stats/statistical_summary.txt,Statistical summary,0,❌
+Genes,results/genes/gene_expression_profiles.csv,Gene expression profiles,5.8,✅
+Genes,results/genes/gene_category_analysis.csv,Gene category analysis,0.7,✅
+Genes,results/genes/gene_analysis_summary.txt,Gene analysis summary,0.7,✅
+Development,results/development/attractor_hierarchy.csv,Attractor hierarchy,0.8,✅
+Development,results/development/pseudotime_analysis.csv,Pseudotime analysis,2.4,✅
+Development,results/development/developmental_summary.txt,Developmental summary,0.4,✅
+Robustness,results/robustness/basin_sizes.csv,Basin size quantification,1.8,✅
+Robustness,results/robustness/stability_scores.csv,Stability scores,1.8,✅
+Robustness,results/robustness/robustness_summary.txt,Robustness summary,0,❌
+Comparison,results/comparison/model_comparison.csv,Model comparison,0,❌
+Comparison,results/comparison/performance_metrics.csv,Performance metrics,0,❌
+Comparison,results/comparison/model_comparison_summary.txt,Comparison summary,0,❌
+Figures,figures/phase3/Figure1a_centroid_attractors_final.png,Figure 1a: Attractor positions,157.6,✅
+Figures,figures/phase3/Figure1b_conceptual_flow_field.png,Figure 1b: Flow field,456.9,✅
+Figures,figures/phase3/Figure1c_basin_boundaries_final.png,Figure 1c: Basin boundaries,224.0,✅
+Figures,figures/phase3/Figure1d_stability_metrics_final.png,Figure 1d: Stability metrics,394.2,✅
+Figures,figures/phase3/Supplementary_Fig2a_GRN_network.png,Supplementary Fig 2a: GRN network,2166.8,✅
+Figures,figures/phase3/Supplementary_Fig4_parameter_sensitivity.png,Supplementary Fig 4: Parameter sensitivity,397.4,✅
+Figures,figures/phase3/validation_summary.png,Validation summary,153.4,✅
+Figures,figures/phase3/statistical_analysis.png,Statistical analysis,0,❌
+Figures,figures/phase3/gene_expression_heatmap.png,Gene expression heatmap,663.4,✅
+Figures,figures/phase3/developmental_tree.png,Developmental tree,513.7,✅
+Figures,figures/phase3/robustness_quantification.png,Robustness quantification,0,❌
+Figures,figures/phase3/model_comparison.png,Model comparison,0,❌

@@ -1,0 +1,36 @@
+fixed_points:
+  max_iterations: 1000
+  n_initial_conditions: 10
+  tolerance: 1e-6
+grn:
+  degradation_rates:
+    default: 0.5
+    max: 0.8
+    min: 0.2
+  expression_file: processed/adata_neurons_normalized.h5ad
+  gene_file: processed/identity_genes_proper_ids.txt
+  half_max_concentrations:
+    default: 1.0
+    max: 5.0
+    min: 0.5
+  hill_coefficients:
+    default: 2.0
+    max: 3.0
+    min: 1.0
+  interaction_types:
+  - activation
+  - repression
+  - no_interaction
+  n_genes: 150
+  production_rates:
+    default: 10.0
+    max: 20.0
+    min: 1.0
+stability:
+  eigenvalue_threshold: -0.01
+  jacobian_step: 1e-6
+visualization:
+  color_palette: tab20
+  figure_dpi: 300
+  pca_components: 2
+  random_seed: 42

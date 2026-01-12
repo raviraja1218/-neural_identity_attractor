@@ -1,0 +1,23 @@
+gene_list:
+- gene_2005
+- gene_4727
+- gene_4679
+- gene_4568
+- gene_1874
+- gene_450
+- gene_329
+- gene_4757
+- gene_4691
+- gene_4703
+- gene_2006
+- gene_2012
+- gene_2009
+- gene_2013
+- gene_2016
+- gene_1161
+- gene_1162
+- gene_1163
+- gene_1083
+- gene_1084
+max_successful_size: 98
+n_genes: 20
